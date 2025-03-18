@@ -1,5 +1,3 @@
-# 🏗️ **Introduction to AWS VPC**
-
 ## 🚀 **What is AWS VPC?**
 
 AWS Virtual Private Cloud (VPC) is a logically isolated network within AWS where you can launch and manage resources securely. It allows complete control over networking, IP addressing, routing, and security.
