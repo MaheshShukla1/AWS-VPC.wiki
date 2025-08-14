@@ -1,0 +1,1 @@
+Rooh cutu procastination chod do 5 minute break lo and do your work and just be consistent and discipline pengu
