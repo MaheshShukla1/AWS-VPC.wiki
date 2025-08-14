@@ -1,0 +1,1 @@
+Cutu procastination chod do 5 minute break leke apna kaam kro documentation kro and do your work cutu 
